@@ -1,0 +1,29 @@
+{
+  "model_architecture": "MobileNetV2 (alpha=0.35)",
+  "input_size": [
+    96,
+    96
+  ],
+  "num_classes": 6,
+  "total_parameters": 492582,
+  "tflite_model_size_kb": 616.25,
+  "accuracy": {
+    "keras_accuracy": 0.375,
+    "tflite_accuracy": 0.435,
+    "keras_loss": 1.4955323934555054
+  },
+  "inference_speed": {
+    "keras_mean_ms": 102.82757499662694,
+    "keras_std_ms": 147.589528841506,
+    "tflite_mean_ms": 1.8409950003842823,
+    "tflite_std_ms": 0.3558309688441385,
+    "speedup": 55.854347771266674
+  },
+  "edge_ai_benefits": {
+    "latency_reduction": "55.85x faster",
+    "model_size": "616.25 KB (deployable on microcontrollers)",
+    "privacy": "Data processed locally, no cloud transmission required",
+    "offline_capability": "Functions without internet connection",
+    "bandwidth_savings": "Zero bandwidth for inference"
+  }
+}
